@@ -15,8 +15,8 @@ class MatchEntity extends Equatable {
 
   const MatchEntity({
     required this.id,
-    required this.awayScore,
-    required this.homeScore,
+     this.awayScore,
+     this.homeScore,
     required this.competitionName,
     this.awaycrest,
     required this.awayTeamName,
