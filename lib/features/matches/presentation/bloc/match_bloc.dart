@@ -23,7 +23,7 @@ class MatchBloc extends Bloc<MatchEvent, MatchState> {
           
     emit(const MatchLoading());
     final DateTime today= DateTime.now();
-    final result = await getusecase(MatchParams(dateFrom: today.subtract(Duration(days: 1)) ,dateTo: today.add(Duration(days: 1)) ));
+    final result = await getusecase(MatchParams(dateFrom: today.subtract(Duration(days: 3)) ,dateTo: today.add(Duration(days: 3)) ));
    
       result.fold(
       (failure) => emit(MatchError(messageFor( failure))),

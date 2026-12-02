@@ -18,6 +18,27 @@ class MatchCard extends StatelessWidget {
       child: Column(
         children: [
           Padding(
+            padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+            child: Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    match.competitionName,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: theme.textTheme.labelMedium?.copyWith(
+                      color: colors.onSurfaceVariant,
+                    ),
+                  ),
+                ),
+                const SizedBox(width: 8),
+                 Text(
+                        '${DateFormat('EEE, d MMM').format(match.kickoff.toLocal())}' ,  style: theme.textTheme.labelMedium?.copyWith(
+          color: colors.onSurfaceVariant,))
+              ],
+            ),
+          ),
+          Padding(
             padding: const EdgeInsets.all(16),
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceAround,
